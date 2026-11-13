@@ -1,0 +1,8 @@
+Contingency table:
+  [[0, 40],
+   [9, 2]]
+
+Chi-square: chi2=39.7403, df=1, p=2.90084e-10
+Fisher exact: p=1.80784e-08
+Min expected count: 1.94
+Primary test (expected < 5): Fisher exact

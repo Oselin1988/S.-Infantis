@@ -1,0 +1,52 @@
+gene,lt2_id,protein_id,wt_MH_Da,mut_MH_Da,delta_mass_Da,feature_class,note
+ompF,STM0999,NP_459974.1,40024.129,,0.0,abundance_only,AA change not reported in Table 1b; SIFT 0.00
+dcm,STM1992,NP_460943.1,54103.618,54202.698,99.08,peak_shift,G253R (Gly->Arg 253)
+menD,STM2309,NP_461251.1,61486.047,,,wt_peak_loss,premature stop; mutant mass < WT but truncation position unknown
+yfeA,STM2410,NP_461351.1,83143.018,83203.054,60.036,peak_shift,S482F (Ser->Phe 482)
+ygbD,STM2841,NP_461762.1,41147.49,41205.496,58.006,peak_shift,G301D (Gly->Asp 301)
+cysG,STM3477,NP_462380.1,50116.177,50072.188,-43.989,peak_shift,D303A (Asp->Ala 303; top hub)
+STM4440,STM4440,NP_463301.1,12312.246,12311.298,-0.948,peak_shift,E22K (Glu->Lys 22)
+rimI,STM4558,NP_463414.1,16677.504,16693.536,16.032,peak_shift,P131L (Pro->Leu 131)
+sthE,STM4591,NP_463447.1,37452.285,,,wt_peak_loss,premature stop; mutant mass < WT but truncation position unknown
+oadB,STM3351,NP_462261.1,44894.665,,,wt_peak_loss,"1-bp del, frameshift; mutant mass < WT but truncation position unknown"
+ccmF,STM2249,NP_461192.1,70338.247,,,wt_peak_loss,"1-bp del, frameshift; mutant mass < WT but truncation position unknown"
+adhE,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+arcB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+asrA,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+asrB,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+asrC,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+cadB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+cbiA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+cbiC,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+cbiD,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+ccmA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+ccmB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+ccmC,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+cysP,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+eutB,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+eutC,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+eutL,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+fis,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+fliB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+fliC,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+fumB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+glxR,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+hcr,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+holB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+hycA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+hycB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+mutM,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+napA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+narG,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+ndh,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+nirB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+pduA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+pduC,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+pduD,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+potE,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+putA,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+putP,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+speF,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+xseB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+yqhD,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+zraP,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only

@@ -1,0 +1,60 @@
+[2026-11-12 20:28:46] INFO: GPMsDB-tk v1.0.2
+[2026-11-12 20:28:46] INFO: GPMsDB_tk identify_wf /mnt/data/salmonella_twin/data/processed/validation_peaklists/WCGH_R1.peaklist -r custom -p 200 -aa -t 10
+[2026-11-12 20:28:46] INFO: [identify_wf] Identify workflow (adjust > identify).
+[2026-11-12 20:28:46] INFO: [identify_wf] Loading databases.
+[2026-11-12 20:28:47] INFO: m/z adjustment using the ribosomal protein database.
+[2026-11-12 20:28:47] INFO: ---itaration 1: +0.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 2: +200.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 3: +400.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 4: +600.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 5: +800.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 6: +1000.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 7: -200.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 8: -400.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 9: -600.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 10: -800.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	5	0.0	
+[2026-11-12 20:28:47] INFO: ---itaration 11: -1000.0 ppm
+[2026-11-12 20:28:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:28:47] INFO: 	GCC_CP167167	4	0.0	
+[2026-11-12 20:28:47] INFO: ---Final result 
+[2026-11-12 20:28:47] INFO: 	Best adjustment: 0.0 ppm, 5
+[2026-11-12 20:28:47] INFO: 
+ {lap time: 00:00:00, total time: 00:00:00}
+[2026-11-12 20:28:47] INFO: [identify] 1st search.
+number of candidates from the 1st screening too low:  /mnt/data/salmonella_twin/data/processed/validation_peaklists/WCGH_R1.peaklist
+[2026-11-12 20:28:47] INFO: [identify] 2nd search.
+[2026-11-12 20:28:47] INFO: [identify] Calculating score.
+[2026-11-12 20:28:47] INFO: Searching done.
+[2026-11-12 20:28:47] INFO: #Search result here: with m/z adjustment of 0.0 ppm
+[2026-11-12 20:28:47] INFO: #Input: 20518 peaks found, 933 peaks used with relative intensity higher than 0.0002
+[2026-11-12 20:28:47] INFO: #Tolerance: 200.0 ppm; Input file: WCGH_R1.peaklist
+[2026-11-12 20:28:47] INFO: #Score type: weighted; Reference type: custom
+[2026-11-12 20:28:47] INFO: #Random sampling score: 0; standard dev: 0
+[2026-11-12 20:28:47] INFO: #Genome Id	protein_hit	ribosomal_hit	score	probability	likelihood(%)	ncbi_name	ncbi_strain	taxonomy_gtdb
+[2026-11-12 20:28:47] INFO: GCC_CP167167	29	5	0.074	2.22e-02	<50%			
+[2026-11-12 20:28:47] INFO: GCC_CP167169	29	5	0.074	2.22e-02	<50%			
+[2026-11-12 20:28:47] INFO: GCC_GCA_000006155.2_ASM615v2_genomic	89	3	0.0	1.99e+01	<50%			
+[2026-11-12 20:28:47] INFO: GCC_GCA_000007385.1_ASM738v1_genomic	50	1	0.0	1.99e+01	<50%			
+[2026-11-12 20:28:47] INFO: Best matched genome is predicted to be: GCC_CP167167
+[2026-11-12 20:28:47] INFO: 
+ {lap time: 00:00:00, total time: 00:00:00}

@@ -1,0 +1,23 @@
+pathway,coupled,expression_only,mutation_only
+Amino acid metabolism,0,2,0
+Anaerobic respiration,0,1,1
+Carbohydrate metabolism,0,1,0
+Cell membrane/cell wall,0,0,1
+Ethanolamine metabolism,0,3,0
+Flagellar assembly,0,2,0
+Heme metabolism,0,3,1
+Hypothetical protein,0,0,1
+Mixed acid fermentation,0,3,0
+Nitrogen metabolism,0,3,0
+Nucleic acids metabolism,0,3,1
+Oxidative phosphorylation,0,2,1
+Polyamines metabolism,0,3,0
+Porphyrin metabolism,0,3,0
+Propanoate metabolism,0,4,0
+RNA metabolism,0,0,1
+Secretion system,1,0,0
+Stress response,0,1,0
+Sulfur metabolism,0,4,1
+Transcription factors,0,1,0
+Transporters,1,1,0
+Ubiquinone/terpenoid,0,0,1

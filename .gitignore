@@ -1,0 +1,24 @@
+data/raw/
+data/reference/
+logs/
+__pycache__/
+*.pyc
+*.bam
+*.bai
+*.vcf.gz
+
+# Genome FASTA (regenerable from accessions)
+data/processed/gpmsdb_input/
+data/processed/gpmsdb_input_extended/
+*.fasta
+*.fna
+
+# DIAMOND databases and outputs (regenerable from .faa)
+*.dmnd
+*.m8
+
+# Extracted reference subsets
+data/processed/lookup/lt2_targets.faa
+
+# Third-party tools (cloned binaries, not part of this project)
+tools/

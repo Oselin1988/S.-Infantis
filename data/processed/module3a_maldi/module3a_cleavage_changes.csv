@@ -1,0 +1,7 @@
+gene,change,pep_len,MH_Da,in_pmf_window
+dcm,lost,25,2676.235,in-window
+dcm,gained,10,1231.671,in-window
+dcm,gained,15,1562.661,in-window
+STM4440,lost,18,1968.076,in-window
+STM4440,gained,6,687.404,out-of-window
+STM4440,gained,12,1298.743,in-window

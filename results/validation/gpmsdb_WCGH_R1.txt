@@ -1,0 +1,66 @@
+[2026-11-12 20:18:10] INFO: GPMsDB-tk v1.0.2
+[2026-11-12 20:18:10] INFO: GPMsDB_tk identify_wf /mnt/data/salmonella_twin/data/processed/validation_peaklists/WCGH_R1.peaklist -r custom -p 200 -aa -t 10
+[2026-11-12 20:18:10] INFO: [identify_wf] Identify workflow (adjust > identify).
+[2026-11-12 20:18:10] INFO: [identify_wf] Loading databases.
+[2026-11-12 20:18:29] INFO: m/z adjustment using the ribosomal protein database.
+[2026-11-12 20:18:31] INFO: ---itaration 1: +0.0 ppm
+[2026-11-12 20:18:31] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:31] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:34] INFO: ---itaration 2: +200.0 ppm
+[2026-11-12 20:18:34] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:34] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:36] INFO: ---itaration 3: +400.0 ppm
+[2026-11-12 20:18:36] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:36] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:39] INFO: ---itaration 4: +600.0 ppm
+[2026-11-12 20:18:39] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:39] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:42] INFO: ---itaration 5: +800.0 ppm
+[2026-11-12 20:18:42] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:42] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:44] INFO: ---itaration 6: +1000.0 ppm
+[2026-11-12 20:18:44] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:44] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:47] INFO: ---itaration 7: -200.0 ppm
+[2026-11-12 20:18:47] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:47] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:49] INFO: ---itaration 8: -400.0 ppm
+[2026-11-12 20:18:49] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:49] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:52] INFO: ---itaration 9: -600.0 ppm
+[2026-11-12 20:18:52] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:52] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:54] INFO: ---itaration 10: -800.0 ppm
+[2026-11-12 20:18:54] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:54] INFO: 	GCA_001312885.1	10	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:57] INFO: ---itaration 11: -1000.0 ppm
+[2026-11-12 20:18:57] INFO: 	genome id	n of hits	average deviation (ppm)	organism
+[2026-11-12 20:18:57] INFO: 	GCA_001312885.1	9	0.0	Kosakonia cowanii JCM 10956 = DSM 18146
+[2026-11-12 20:18:57] INFO: ---Final result 
+[2026-11-12 20:18:57] INFO: 	Best adjustment: 0.0 ppm, 10
+[2026-11-12 20:18:57] INFO: 
+ {lap time: 00:00:47, total time: 00:00:47}
+[2026-11-12 20:18:57] INFO: [identify] 1st search.
+[2026-11-12 20:19:00] INFO: [identify] 2nd search.
+[2026-11-12 20:19:00] INFO: [identify] Calculating score.
+[2026-11-12 20:19:00] INFO: [identify] Calculating scores from ramdomly selected genomes.
+[2026-11-12 20:19:00] INFO: Searching done.
+[2026-11-12 20:19:00] INFO: #Search result here: with m/z adjustment of 0.0 ppm
+[2026-11-12 20:19:00] INFO: #Input: 20518 peaks found, 933 peaks used with relative intensity higher than 0.0002
+[2026-11-12 20:19:00] INFO: #Tolerance: 200.0 ppm; Input file: WCGH_R1.peaklist
+[2026-11-12 20:19:00] INFO: #Score type: weighted; Reference type: custom
+[2026-11-12 20:19:00] INFO: #Random sampling score: 0.04; standard dev: 0.01
+[2026-11-12 20:19:00] INFO: #Genome Id	protein_hit	ribosomal_hit	score	probability	likelihood(%)	ncbi_name	ncbi_strain	taxonomy_gtdb
+[2026-11-12 20:19:00] INFO: GCA_003326655.1	163	7	0.101	1.78e+00	50%	Bacillus licheniformis	MUST	d__Bacteria;p__Firmicutes;c__Bacilli;o__Bacillales;f__Bacillaceae;g__Bacillus;s__Bacillus licheniformis
+[2026-11-12 20:19:00] INFO: GCA_002453315.1	41	7	0.101	1.79e+00	50%	Bacillales bacterium UBA6768	UBA6768	d__Bacteria;p__Firmicutes;c__Bacilli;o__Bacillales;f__Amphibacillaceae;g__Pseudogracilibacillus;s__Pseudogracilibacillus sp002453315
+[2026-11-12 20:19:00] INFO: GCA_003521435.1	42	7	0.101	1.86e+00	50%	Salmonella bongori	UBA7987	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: GCF_002037625.1	42	7	0.1	1.95e+00	50%	Salmonella bongori serovar 44:z39:-	BCW_1554	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: GCF_002035225.1	50	7	0.098	2.18e+00	50%	Salmonella enterica subsp. indica serovar 11:b:1,7	BCW_1559	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella enterica
+[2026-11-12 20:19:00] INFO: GCF_002035265.1	46	7	0.098	2.21e+00	50%	Salmonella bongori serovar 48:z35:-	BCW_1557	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: GCA_003521525.1	41	7	0.098	2.30e+00	50%	Salmonella bongori	UBA7989	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: GCF_002035315.1	44	7	0.097	2.32e+00	50%	Salmonella bongori serovar 48:i:-	BCW_1552	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: GCF_002211925.1	40	7	0.096	2.48e+00	50%	Salmonella bongori serovar 66:z41:- str. SA19983605	SA19983605	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: GCF_000252995.1	40	7	0.096	2.50e+00	50%	Salmonella bongori NCTC 12419	NCTC 12419	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria;o__Enterobacterales;f__Enterobacteriaceae;g__Salmonella;s__Salmonella bongori
+[2026-11-12 20:19:00] INFO: Best matched genome is predicted to be: GCA_003326655.1
+[2026-11-12 20:19:00] INFO: 
+ {lap time: 00:00:03, total time: 00:00:49}

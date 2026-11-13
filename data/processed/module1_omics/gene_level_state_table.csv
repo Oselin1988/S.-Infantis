@@ -1,0 +1,52 @@
+gene,lt2_id,mutation_type,sift,transcript_dir,protein_dir,pathway,hub,note
+STM4440,STM4440,missense,,,,Hypothetical protein,False,putative cytoplasmic protein
+adhE,,,,up,up,Mixed acid fermentation,True,
+arcB,,,,,up,Amino acid metabolism,False,
+asrA,,,,down,,Sulfur metabolism,False,
+asrB,,,,down,,Sulfur metabolism,False,
+asrC,,,,down,,Sulfur metabolism,False,
+cadB,,,,up,up,Polyamines metabolism,False,
+cbiA,,,,,up,Porphyrin metabolism,False,
+cbiC,,,,,up,Porphyrin metabolism,False,
+cbiD,,,,,up,Porphyrin metabolism,False,
+ccmA,,,,,up,Heme metabolism,False,
+ccmB,,,,,up,Heme metabolism,False,
+ccmC,,,,,up,Heme metabolism,False,
+ccmF,STM2249,deletion_frameshift,,,,Heme metabolism,False,cytochrome c biogenesis
+cysG,STM3477,missense,0.0,,,Sulfur metabolism,True,"siroheme synthase; transcript up, protein down"
+cysP,,,,up,,Sulfur metabolism,False,
+dcm,STM1992,missense,0.0,,,Nucleic acids metabolism,False,DNA cytosine methylase
+eutB,,,,,down,Ethanolamine metabolism,False,
+eutC,,,,,down,Ethanolamine metabolism,False,
+eutL,,,,,down,Ethanolamine metabolism,False,
+fis,,,,up,up,Transcription factors,False,
+fliB,,,,up,,Flagellar assembly,False,
+fliC,,,,down,down,Flagellar assembly,False,
+fumB,,,,up,,Anaerobic respiration,False,
+glxR,,,,,down,Carbohydrate metabolism,False,
+hcr,,,,up,,Oxidative phosphorylation,False,
+holB,,,,up,,Nucleic acids metabolism,False,
+hycA,,,,up,up,Mixed acid fermentation,False,
+hycB,,,,up,up,Mixed acid fermentation,False,
+menD,STM2309,stop_gained,,,,Ubiquinone/terpenoid,False,2-oxoglutarate decarboxylase
+mutM,,,,up,,Nucleic acids metabolism,False,
+napA,,,,up,up,Nitrogen metabolism,False,
+narG,,,,up,up,Nitrogen metabolism,False,
+ndh,,,,up,,Oxidative phosphorylation,False,
+nirB,,,,up,up,Nitrogen metabolism,False,
+oadB,STM3351,deletion_frameshift,,,,Anaerobic respiration,False,oxaloacetate decarboxylase beta
+ompF,STM0999,missense,0.0,,,Transporters,False,outer membrane porin; transcript+protein down
+pduA,,,,,up,Propanoate metabolism,False,
+pduC,,,,,up,Propanoate metabolism,False,
+pduD,,,,,up,Propanoate metabolism,False,
+potE,,,,up,up,Polyamines metabolism,False,
+putA,,,,down,,Amino acid metabolism,True,
+putP,,,,down,,Transporters,False,
+rimI,STM4558,missense,0.0,,,RNA metabolism,False,ribosomal protein S18 modification
+speF,,,,up,up,Polyamines metabolism,False,
+sthE,STM4591,stop_gained,,,,Secretion system,False,fimbrial subunit; transcript down
+xseB,,,,up,,Nucleic acids metabolism,False,
+yfeA,STM2410,missense,0.07,,,Cell membrane/cell wall,False,diguanylate cyclase/phosphodiesterase
+ygbD,STM2841,missense,0.0,,,Oxidative phosphorylation,False,putative oxidoreductase (norW)
+yqhD,,,,,up,Propanoate metabolism,False,
+zraP,,,,down,,Stress response,False,

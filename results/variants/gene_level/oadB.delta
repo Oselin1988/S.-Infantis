@@ -1,0 +1,7 @@
+/mnt/data/salmonella_twin/results/variants/gene_level/ncp_oadB.fasta /mnt/data/salmonella_twin/results/variants/gene_level/acv_oadB.fasta
+NUCMER
+>ENA|CP167167|CP167167.1:3013477-3016778 ENA|CP167169|CP167169.1:3013477-3016778 3302 3302
+1 3145 156 3302 3 3 0
+-2535
+-584
+0

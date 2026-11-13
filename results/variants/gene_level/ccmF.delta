@@ -1,0 +1,8 @@
+/mnt/data/salmonella_twin/results/variants/gene_level/ncp_ccmF.fasta /mnt/data/salmonella_twin/results/variants/gene_level/acv_ccmF.fasta
+NUCMER
+>ENA|CP167167|CP167167.1:26767-30698 ENA|CP167169|CP167169.1:26767-30698 3932 3932
+1 3932 1 3931 8 8 0
+-849
+2002
+37
+0

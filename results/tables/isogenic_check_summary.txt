@@ -1,0 +1,1 @@
+NCP(CP167167) vs ACV(CP167169): 1 block, 4617733 bp aligned, 99.9205% identity, no structural rearrangements

@@ -1,0 +1,76 @@
+=== Mass table verification report ===
+
+[1] Source assemblies:
+  NCP: /mnt/data/salmonella_twin/results/tables/CP167167_proteins.faa
+  ACV: /mnt/data/salmonella_twin/results/tables/CP167169_proteins.faa
+  NCP file size: 1973655 bytes
+  ACV file size: 1973815 bytes
+
+[2] Protein IDs:
+  gene       ncp_id                                   acv_id                                    ncp_len  acv_len
+  ompF       CP167167.1_2621                          CP167169.1_2623                               363      363
+  dcm        CP167167.1_1695                          CP167169.1_1696                               476      476
+  menD       CP167167.1_1406                          CP167169.1_1406                               556      328
+  yfeA       CP167167.1_1304                          CP167169.1_1303                               729      729
+  ygbD       CP167167.1_1005                          CP167169.1_1005                               377      377
+  cysG       CP167167.1_358                           CP167169.1_358                                457      457
+  STM4440    CP167167.1_3707                          CP167169.1_3711                               109      109
+  rimI       CP167167.1_3596                          CP167169.1_3600                               148      148
+  sthE       CP167167.1_3566                          CP167169.1_3570                               361      297
+  oadB       CP167167.1_2813                          CP167169.1_2815                               433      433
+  ccmF       CP167167.1_24                            CP167169.1_24                                 643      618
+
+[3] Chemical convention:
+  All masses: monoisotopic [M+H]+
+  Residue masses: standard monoisotopic (see Methods)
+  H2O = 18.010565 Da, proton = 1.007276 Da
+  → CONSISTENT across NCP and ACV (same convention, same error cancels in Δ)
+
+[4] Initiator methionine (first residue of each protein):
+  ompF       NCP start: M    ACV start: M
+  dcm        NCP start: M    ACV start: M
+  menD       NCP start: M    ACV start: M
+  yfeA       NCP start: M    ACV start: M
+  ygbD       NCP start: M    ACV start: M
+  cysG       NCP start: M    ACV start: M
+  STM4440    NCP start: M    ACV start: M
+  rimI       NCP start: M    ACV start: M
+  sthE       NCP start: M    ACV start: M
+  oadB       NCP start: M    ACV start: M
+  ccmF       NCP start: M    ACV start: M
+  Note: initiator Met removal NOT modelled. In MALDI-TOF of intact proteins,
+  the N-terminal Met is often removed in vivo. Because this affects both
+  NCP and ACV equally, it does not change Δmass but would offset absolute
+  m/z by ~131 Da if comparing to measured spectra. EXPLICITLY EXCLUDED.
+
+[5] Signal peptide processing:
+  Not modelled. The theoretical masses reflect full-length predicted
+  proteins. In MALDI-TOF, signal peptide cleavage can reduce observed
+  mass by 1.5-3 kDa for secreted proteins. EXPLICITLY EXCLUDED.
+
+[6] Tryptic cleavage rules:
+  Cleave after K or R, not before P (standard trypsin specificity)
+  Missed cleavages: 0-2 tested in Module 3A
+  Reported PMF peptides: 0 missed cleavages (in-silico, 1 major peptide per gene)
+
+[7] Coverage denominator consistency:
+  Total genes in table: 11
+  Intact features:  {'peak_shift': 7, 'intact_peak_loss': 3, 'abundance_only': 1}
+  Intact in-window: 2/11
+  PMF in-window:    8/11
+  Denominator = 11 (all mutated genes) throughout
+  NOTE: PMF-in-window counts exclude:
+    - ompF (peak at 4023.7 Da, marginal above 4000 Da window)
+    - sthE (fragments at 306 and 668 Da, below 700 Da window)
+    - oadB (no protein-level difference detected)
+  These three are reported as 'not in window' rather than removed from denominator.
+
+[8] Independent recomputation spot-check:
+  cysG       recomputed NCP=50128.166 ACV=50084.176 delta=-43.99
+             table value: NCP=50128.166 ACV=50084.176 delta=-43.99
+  rimI       recomputed NCP=16704.552 ACV=16720.583 delta=16.031
+             table value: NCP=16704.552 ACV=16720.583 delta=16.031
+  dcm        recomputed NCP=54129.688 ACV=54228.767 delta=99.079
+             table value: NCP=54129.688 ACV=54228.767 delta=99.079
+
+=== END VERIFICATION ===

@@ -1,0 +1,18 @@
+Module 2 — Disentangled identity-state summary
+=============================================
+
+Input: /mnt/data/salmonella_twin/data/processed/module1_omics/gene_level_state_table.csv
+Total genes: 51
+  mutation_only     : 9
+  expression_only   : 40
+  coupled           : 2
+  neither           : 0
+
+Independence test (chi-square): p = 0.0000
+  interpretation: COUPLED
+
+Vulnerability simulation:
+  original state signal : 42
+  identity signal       : 11
+  escape point          : revert 22/42 genes (52.4%)
+  → at escape point, state detector <50% confidence, identity detector retains 100%
