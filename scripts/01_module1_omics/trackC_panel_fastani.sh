@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ROOT=/mnt/data/salmonella_twin
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 PANEL="$ROOT/data/reference/infantis_panel"
 mkdir -p "$PANEL"
 cd "$PANEL"

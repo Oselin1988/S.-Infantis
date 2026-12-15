@@ -1,18 +1,41 @@
-Module 2 — Disentangled identity-state summary
-=============================================
+Module 2 — Identity-state and vulnerability summary
+===================================================
 
-Input: /mnt/data/salmonella_twin/data/processed/module1_omics/gene_level_state_table.csv
+Input: /mnt/data/salmonella_twin_corrected/data/processed/module1_omics/gene_level_state_table.csv
 Total genes: 51
+Source-defined mutation candidates: 11
+Expression-state-associated genes: 42
+
+Four-category descriptive partition:
   mutation_only     : 9
   expression_only   : 40
   coupled           : 2
   neither           : 0
 
-Independence test (chi-square): p = 0.0000
-  interpretation: COUPLED
+Statistical interpretation:
+  The mutation/expression contingency table is descriptive only.
+  The analysis universe is the union of mutation candidates and
+  expression-associated genes; the neither cell is absent by
+  construction. No chi-square or Fisher inferential test was
+  used to claim biological coupling or independence.
 
-Vulnerability simulation:
-  original state signal : 42
-  identity signal       : 11
-  escape point          : revert 22/42 genes (52.4%)
-  → at escape point, state detector <50% confidence, identity detector retains 100%
+Baseline vulnerability simulation:
+  Initial state-bearing genes: 42
+  Mutation-candidate count retained: 11
+  First point below 50% retention: 22/42 (52.4%)
+  Retention immediately before threshold: 50.0%
+  Retention at threshold: 47.6%
+
+cysG sensitivity analysis:
+  cysG reclassified as coupled for sensitivity analysis.
+  State-bearing genes: 43
+  First point below 50% retention: 22/43 (51.2%)
+  Retention immediately before threshold: 51.2%
+  Retention at threshold: 48.8%
+
+Interpretation:
+  The simulation progressively removes expression-derived
+  state contributions. It does not simulate biological reversion,
+  experimental detection, or diagnostic confidence. The fixed
+  mutation-candidate count is a representation of the source-
+  defined identity set, not a measured detector performance.

@@ -1,0 +1,23 @@
+mode,detector,K,cumulative_score,selected_genes,score_interpretation
+intact,Bruker_Microflex_linear_R1500,1,0.721070218458205,rimI,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,2,0.8412639951623953,rimI;STM4440,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,3,0.8412639951623953,rimI;STM4440;ompF,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,4,0.8412639951623953,rimI;STM4440;ompF;dcm,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,5,0.8412639951623953,rimI;STM4440;ompF;dcm;menD,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,6,0.8412639951623953,rimI;STM4440;ompF;dcm;menD;yfeA,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,7,0.8412639951623953,rimI;STM4440;ompF;dcm;menD;yfeA;ygbD,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,8,0.8412639951623953,rimI;STM4440;ompF;dcm;menD;yfeA;ygbD;cysG,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,9,0.8412639951623953,rimI;STM4440;ompF;dcm;menD;yfeA;ygbD;cysG;sthE,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,10,0.8412639951623953,rimI;STM4440;ompF;dcm;menD;yfeA;ygbD;cysG;sthE;oadB,intact Gaussian model-derived score
+intact,Bruker_Microflex_linear_R1500,11,0.8412639951623953,rimI;STM4440;ompF;dcm;menD;yfeA;ygbD;cysG;sthE;oadB;ccmF,intact Gaussian model-derived score
+pmf,Bruker_Microflex_reflectron_R12000,1,1.0,dcm,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,2,2.0,dcm;menD,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,3,3.0,dcm;menD;yfeA,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,4,4.0,dcm;menD;yfeA;ygbD,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,5,5.0,dcm;menD;yfeA;ygbD;cysG,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,6,6.0,dcm;menD;yfeA;ygbD;cysG;STM4440,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,7,7.0,dcm;menD;yfeA;ygbD;cysG;STM4440;rimI,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,8,8.0,dcm;menD;yfeA;ygbD;cysG;STM4440;rimI;sthE,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,9,9.0,dcm;menD;yfeA;ygbD;cysG;STM4440;rimI;sthE;ccmF,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,10,9.0,dcm;menD;yfeA;ygbD;cysG;STM4440;rimI;sthE;ccmF;ompF,PMF theoretical upper-bound eligibility score; not calibrated probability
+pmf,Bruker_Microflex_reflectron_R12000,11,9.0,dcm;menD;yfeA;ygbD;cysG;STM4440;rimI;sthE;ccmF;ompF;oadB,PMF theoretical upper-bound eligibility score; not calibrated probability

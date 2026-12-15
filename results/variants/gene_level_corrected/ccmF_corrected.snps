@@ -1,0 +1,6 @@
+/mnt/data/salmonella_twin_corrected/results/variants/gene_level_corrected/ccmF_NCP.fna /mnt/data/salmonella_twin_corrected/results/variants/gene_level_corrected/ccmF_ACV.fna
+NUCMER
+
+    [P1]  [SUB]  [P2]      |   [BUFF]   [DIST]  |  [LEN R]  [LEN Q]  | [FRM]  [TAGS]
+========================================================================================
+    1850   G .   1849      |        9        9  |     1932     1857  |  1  1  ccmF_NCP|CP167167.1|27767-29698|strand=+	ccmF_ACV|CP167169.1|27768-29624|strand=+

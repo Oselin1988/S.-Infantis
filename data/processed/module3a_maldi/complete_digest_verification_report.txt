@@ -1,0 +1,27 @@
+MODULE 3A COMPLETE-DIGEST RECOMPUTATION
+Repository: /mnt/data/salmonella_twin_corrected
+NCP proteins: /mnt/data/salmonella_twin_corrected/results/tables/CP167167_proteins.faa
+ACV proteins: /mnt/data/salmonella_twin_corrected/results/tables/CP167169_proteins.faa
+Digest: trypsin K/R except before P; 0-2 missed cleavages
+PMF window: 700-4000 Da; mass convention monoisotopic [M+H]+
+Masses compared to 0.001 Da; isobaric I/L substitutions are not distinct mass features.
+Repeated peptide forms with the same mass are collapsed to one mass feature.
+No NCP/ACV MALDI spectra were available; all features are theoretical.
+
+Intact-window genes: 2/11
+Complete-digest PMF-eligible genes: 9/11
+PMF-eligible: dcm, menD, yfeA, ygbD, cysG, STM4440, rimI, sthE, ccmF
+PMF-not-eligible: ompF, oadB
+
+GENE SUMMARY
+ompF: NCP-specific in-window masses=0; ACV-specific in-window masses=0; eligible=False
+dcm: NCP-specific in-window masses=2; ACV-specific in-window masses=8; eligible=True
+menD: NCP-specific in-window masses=36; ACV-specific in-window masses=0; eligible=True
+yfeA: NCP-specific in-window masses=5; ACV-specific in-window masses=5; eligible=True
+ygbD: NCP-specific in-window masses=3; ACV-specific in-window masses=3; eligible=True
+cysG: NCP-specific in-window masses=3; ACV-specific in-window masses=3; eligible=True
+STM4440: NCP-specific in-window masses=3; ACV-specific in-window masses=7; eligible=True
+rimI: NCP-specific in-window masses=2; ACV-specific in-window masses=2; eligible=True
+sthE: NCP-specific in-window masses=4; ACV-specific in-window masses=1; eligible=True
+oadB: NCP-specific in-window masses=0; ACV-specific in-window masses=0; eligible=False
+ccmF: NCP-specific in-window masses=8; ACV-specific in-window masses=3; eligible=True

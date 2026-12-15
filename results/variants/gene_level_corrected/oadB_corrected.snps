@@ -1,0 +1,5 @@
+/mnt/data/salmonella_twin_corrected/results/variants/gene_level_corrected/oadB_NCP.fna /mnt/data/salmonella_twin_corrected/results/variants/gene_level_corrected/oadB_ACV.fna
+NUCMER
+
+    [P1]  [SUB]  [P2]      |   [BUFF]   [DIST]  |  [LEN R]  [LEN Q]  | [FRM]  [TAGS]
+========================================================================================

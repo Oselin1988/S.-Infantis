@@ -1,7 +1,21 @@
-gene,change,pep_len,MH_Da,in_pmf_window
-dcm,lost,25,2676.235,in-window
-dcm,gained,10,1231.671,in-window
-dcm,gained,15,1562.661,in-window
-STM4440,lost,18,1968.076,in-window
-STM4440,gained,6,687.404,out-of-window
-STM4440,gained,12,1298.743,in-window
+gene,side,mass_MH_Da,change,in_pmf_window,peptide_sequences
+dcm,NCP_specific,2676.235,differential complete-digest mass feature,in-window,IIMQTLDELGYDVADAADNGPDDPK
+dcm,NCP_specific,3718.693,differential complete-digest mass feature,in-window,SHDQGNTFRIIMQTLDELGYDVADAADNGPDDPK
+dcm,ACV_specific,1231.671,differential complete-digest mass feature,in-window,IIMQTLDELR
+dcm,ACV_specific,1562.661,differential complete-digest mass feature,in-window,YDVADAADNGPDDPK
+dcm,ACV_specific,2274.13,differential complete-digest mass feature,in-window,SHDQGNTFRIIMQTLDELR
+dcm,ACV_specific,2629.351,differential complete-digest mass feature,in-window,NLKSHDQGNTFRIIMQTLDELR
+dcm,ACV_specific,2775.314,differential complete-digest mass feature,in-window,IIMQTLDELRYDVADAADNGPDDPK
+dcm,ACV_specific,3004.418,differential complete-digest mass feature,in-window,YDVADAADNGPDDPKIIDGQHFLPQHR
+dcm,ACV_specific,3289.562,differential complete-digest mass feature,in-window,YDVADAADNGPDDPKIIDGQHFLPQHRER
+dcm,ACV_specific,3817.772,differential complete-digest mass feature,in-window,SHDQGNTFRIIMQTLDELRYDVADAADNGPDDPK
+STM4440,NCP_specific,1968.076,differential complete-digest mass feature,in-window,INELAEQVLTQVDGLLGR
+STM4440,NCP_specific,2633.364,differential complete-digest mass feature,in-window,HDAGERINELAEQVLTQVDGLLGR
+STM4440,NCP_specific,3348.696,differential complete-digest mass feature,in-window,MDNGAVKHDAGERINELAEQVLTQVDGLLGR
+STM4440,ACV_specific,1298.743,differential complete-digest mass feature,in-window,QVLTQVDGLLGR
+STM4440,ACV_specific,1352.692,differential complete-digest mass feature,in-window,HDAGERINELAK
+STM4440,ACV_specific,1967.128,differential complete-digest mass feature,in-window,INELAKQVLTQVDGLLGR
+STM4440,ACV_specific,2068.024,differential complete-digest mass feature,in-window,MDNGAVKHDAGERINELAK
+STM4440,ACV_specific,2632.417,differential complete-digest mass feature,in-window,HDAGERINELAKQVLTQVDGLLGR
+STM4440,ACV_specific,3347.812,differential complete-digest mass feature,in-window,QVLTQVDGLLGRHHIVPNAVQTQMLTSHVR
+STM4440,ACV_specific,3914.086,differential complete-digest mass feature,in-window,QVLTQVDGLLGRHHIVPNAVQTQMLTSHVRAMAHR

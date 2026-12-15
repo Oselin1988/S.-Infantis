@@ -6,12 +6,14 @@ import sys, csv, subprocess
 from collections import Counter
 from pathlib import Path
 
-snps_tsv = "/mnt/data/salmonella_twin/results/variants/mummer/snps.tsv"
-gff_path = "/mnt/data/salmonella_twin/results/tables/CP167167_genes.gff"
-out_tsv  = "/mnt/data/salmonella_twin/results/variants/variants_annotated.tsv"
-LT2_FAA  = "/mnt/data/salmonella_twin/data/reference/lt2/ncbi/ncbi_dataset/data/GCF_000006945.2/protein.faa"
-NCP_FAA  = "/mnt/data/salmonella_twin/results/tables/CP167167_proteins.faa"
-WORKDIR  = "/mnt/data/salmonella_twin/data/processed/lookup"
+ROOT = Path(__file__).resolve().parents[2]
+
+snps_tsv = str(ROOT / "results/variants/mummer/snps.tsv")
+gff_path = str(ROOT / "results/tables/CP167167_genes.gff")
+out_tsv = str(ROOT / "results/variants/variants_annotated.tsv")
+LT2_FAA = str(ROOT / "data/reference/lt2/ncbi/ncbi_dataset/data/GCF_000006945.2/protein.faa")
+NCP_FAA = str(ROOT / "results/tables/CP167167_proteins.faa")
+WORKDIR = str(ROOT / "data/processed/lookup")
 
 Path(WORKDIR).mkdir(parents=True, exist_ok=True)
 

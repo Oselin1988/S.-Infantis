@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency, fisher_exact
 
-ROOT = Path("/mnt/data/salmonella_twin")
+ROOT = Path(__file__).resolve().parents[2]
 IN = ROOT / "data/processed/module2_latent/module2_gene_categories.csv"
 OUT = ROOT / "data/processed/module2_latent"
 

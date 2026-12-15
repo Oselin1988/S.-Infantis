@@ -1,0 +1,9 @@
+CORRECTED FIGURE GENERATION MANIFEST
+Repository: /mnt/data/salmonella_twin_corrected
+Output directory: /mnt/data/salmonella_twin_corrected/results/figures/corrected
+Figures generated: 1-5; each saved as PNG, PDF and TIFF.
+Source CSVs: Module 2 gene categories and vulnerability; Module 3A complete-digest table and PMF summary; Module 4 coverage, resolution, matrix and scores; Module 5 panel and simulated Bayesian trajectories.
+No NCP/ACV MALDI spectra were available. Figures show theoretical predictions and simulated update demonstrations only.
+Figure 1 category counts: {'mutation_only': 9, 'expression_only': 40, 'coupled': 2, 'neither': 0}
+First point below 50% state signal: 22 reversions.
+Check all captions and manuscript numerical claims against the source CSVs before submission.

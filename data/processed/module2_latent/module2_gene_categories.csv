@@ -1,52 +1,52 @@
-gene,lt2_id,mutation_type,sift,transcript_dir,protein_dir,pathway,hub,note,category,expression_score,mutation_score
-STM4440,STM4440,missense,,,,Hypothetical protein,False,putative cytoplasmic protein,mutation_only,0,1
-adhE,,,,up,up,Mixed acid fermentation,True,,expression_only,1,0
-arcB,,,,,up,Amino acid metabolism,False,,expression_only,1,0
-asrA,,,,down,,Sulfur metabolism,False,,expression_only,-1,0
-asrB,,,,down,,Sulfur metabolism,False,,expression_only,-1,0
-asrC,,,,down,,Sulfur metabolism,False,,expression_only,-1,0
-cadB,,,,up,up,Polyamines metabolism,False,,expression_only,1,0
-cbiA,,,,,up,Porphyrin metabolism,False,,expression_only,1,0
-cbiC,,,,,up,Porphyrin metabolism,False,,expression_only,1,0
-cbiD,,,,,up,Porphyrin metabolism,False,,expression_only,1,0
-ccmA,,,,,up,Heme metabolism,False,,expression_only,1,0
-ccmB,,,,,up,Heme metabolism,False,,expression_only,1,0
-ccmC,,,,,up,Heme metabolism,False,,expression_only,1,0
-ccmF,STM2249,deletion_frameshift,,,,Heme metabolism,False,cytochrome c biogenesis,mutation_only,0,1
-cysG,STM3477,missense,0.0,up,down,Sulfur metabolism,True,"siroheme synthase; transcript up, protein down",mutation_only,0,1
-cysP,,,,up,,Sulfur metabolism,False,,expression_only,1,0
-dcm,STM1992,missense,0.0,,,Nucleic acids metabolism,False,DNA cytosine methylase,mutation_only,0,1
-eutB,,,,,down,Ethanolamine metabolism,False,,expression_only,-1,0
-eutC,,,,,down,Ethanolamine metabolism,False,,expression_only,-1,0
-eutL,,,,,down,Ethanolamine metabolism,False,,expression_only,-1,0
-fis,,,,up,up,Transcription factors,False,,expression_only,1,0
-fliB,,,,up,,Flagellar assembly,False,,expression_only,1,0
-fliC,,,,down,down,Flagellar assembly,False,,expression_only,-1,0
-fumB,,,,up,,Anaerobic respiration,False,,expression_only,1,0
-glxR,,,,,down,Carbohydrate metabolism,False,,expression_only,-1,0
-hcr,,,,up,,Oxidative phosphorylation,False,,expression_only,1,0
-holB,,,,up,,Nucleic acids metabolism,False,,expression_only,1,0
-hycA,,,,up,up,Mixed acid fermentation,False,,expression_only,1,0
-hycB,,,,up,up,Mixed acid fermentation,False,,expression_only,1,0
-menD,STM2309,stop_gained,,,,Ubiquinone/terpenoid,False,2-oxoglutarate decarboxylase,mutation_only,0,1
-mutM,,,,up,,Nucleic acids metabolism,False,,expression_only,1,0
-napA,,,,up,up,Nitrogen metabolism,False,,expression_only,1,0
-narG,,,,up,up,Nitrogen metabolism,False,,expression_only,1,0
-ndh,,,,up,,Oxidative phosphorylation,False,,expression_only,1,0
-nirB,,,,up,up,Nitrogen metabolism,False,,expression_only,1,0
-oadB,STM3351,deletion_frameshift,,,,Anaerobic respiration,False,oxaloacetate decarboxylase beta,mutation_only,0,1
-ompF,STM0999,missense,0.0,down,down,Transporters,False,outer membrane porin; transcript+protein down,coupled,-1,1
-pduA,,,,,up,Propanoate metabolism,False,,expression_only,1,0
-pduC,,,,,up,Propanoate metabolism,False,,expression_only,1,0
-pduD,,,,,up,Propanoate metabolism,False,,expression_only,1,0
-potE,,,,up,up,Polyamines metabolism,False,,expression_only,1,0
-putA,,,,down,,Amino acid metabolism,True,,expression_only,-1,0
-putP,,,,down,,Transporters,False,,expression_only,-1,0
-rimI,STM4558,missense,0.0,,,RNA metabolism,False,ribosomal protein S18 modification,mutation_only,0,1
-speF,,,,up,up,Polyamines metabolism,False,,expression_only,1,0
-sthE,STM4591,stop_gained,,down,,Secretion system,False,fimbrial subunit; transcript down,coupled,-1,1
-xseB,,,,up,,Nucleic acids metabolism,False,,expression_only,1,0
-yfeA,STM2410,missense,0.07,,,Cell membrane/cell wall,False,diguanylate cyclase/phosphodiesterase,mutation_only,0,1
-ygbD,STM2841,missense,0.0,,,Oxidative phosphorylation,False,putative oxidoreductase (norW),mutation_only,0,1
-yqhD,,,,,up,Propanoate metabolism,False,,expression_only,1,0
-zraP,,,,down,,Stress response,False,,expression_only,-1,0
+gene,lt2_id,mutation_type,sift,transcript_dir,protein_dir,pathway,hub,note,transcript_score,protein_score,expression_score,mutation_score,expression_state_associated,category
+STM4440,STM4440,missense,,,,Hypothetical protein,False,putative cytoplasmic protein,0,0,0,1,False,mutation_only
+adhE,,,,up,up,Mixed acid fermentation,True,,1,1,1,0,True,expression_only
+arcB,,,,,up,Amino acid metabolism,False,,0,1,1,0,True,expression_only
+asrA,,,,down,,Sulfur metabolism,False,,-1,0,-1,0,True,expression_only
+asrB,,,,down,,Sulfur metabolism,False,,-1,0,-1,0,True,expression_only
+asrC,,,,down,,Sulfur metabolism,False,,-1,0,-1,0,True,expression_only
+cadB,,,,up,up,Polyamines metabolism,False,,1,1,1,0,True,expression_only
+cbiA,,,,,up,Porphyrin metabolism,False,,0,1,1,0,True,expression_only
+cbiC,,,,,up,Porphyrin metabolism,False,,0,1,1,0,True,expression_only
+cbiD,,,,,up,Porphyrin metabolism,False,,0,1,1,0,True,expression_only
+ccmA,,,,,up,Heme metabolism,False,,0,1,1,0,True,expression_only
+ccmB,,,,,up,Heme metabolism,False,,0,1,1,0,True,expression_only
+ccmC,,,,,up,Heme metabolism,False,,0,1,1,0,True,expression_only
+ccmF,STM2249,deletion_frameshift,,,,Heme metabolism,False,cytochrome c biogenesis,0,0,0,1,False,mutation_only
+cysG,STM3477,missense,0.0,up,down,Sulfur metabolism,True,"siroheme synthase; transcript up, protein down",1,-1,0,1,False,mutation_only
+cysP,,,,up,,Sulfur metabolism,False,,1,0,1,0,True,expression_only
+dcm,STM1992,missense,0.0,,,Nucleic acids metabolism,False,DNA cytosine methylase,0,0,0,1,False,mutation_only
+eutB,,,,,down,Ethanolamine metabolism,False,,0,-1,-1,0,True,expression_only
+eutC,,,,,down,Ethanolamine metabolism,False,,0,-1,-1,0,True,expression_only
+eutL,,,,,down,Ethanolamine metabolism,False,,0,-1,-1,0,True,expression_only
+fis,,,,up,up,Transcription factors,False,,1,1,1,0,True,expression_only
+fliB,,,,up,,Flagellar assembly,False,,1,0,1,0,True,expression_only
+fliC,,,,down,down,Flagellar assembly,False,,-1,-1,-1,0,True,expression_only
+fumB,,,,up,,Anaerobic respiration,False,,1,0,1,0,True,expression_only
+glxR,,,,,down,Carbohydrate metabolism,False,,0,-1,-1,0,True,expression_only
+hcr,,,,up,,Oxidative phosphorylation,False,,1,0,1,0,True,expression_only
+holB,,,,up,,Nucleic acids metabolism,False,,1,0,1,0,True,expression_only
+hycA,,,,up,up,Mixed acid fermentation,False,,1,1,1,0,True,expression_only
+hycB,,,,up,up,Mixed acid fermentation,False,,1,1,1,0,True,expression_only
+menD,STM2309,stop_gained,,,,Ubiquinone/terpenoid,False,2-oxoglutarate decarboxylase,0,0,0,1,False,mutation_only
+mutM,,,,up,,Nucleic acids metabolism,False,,1,0,1,0,True,expression_only
+napA,,,,up,up,Nitrogen metabolism,False,,1,1,1,0,True,expression_only
+narG,,,,up,up,Nitrogen metabolism,False,,1,1,1,0,True,expression_only
+ndh,,,,up,,Oxidative phosphorylation,False,,1,0,1,0,True,expression_only
+nirB,,,,up,up,Nitrogen metabolism,False,,1,1,1,0,True,expression_only
+oadB,STM3351,deletion_frameshift,,,,Anaerobic respiration,False,oxaloacetate decarboxylase beta,0,0,0,1,False,mutation_only
+ompF,STM0999,missense,0.0,down,down,Transporters,False,outer membrane porin; transcript+protein down,-1,-1,-1,1,True,coupled
+pduA,,,,,up,Propanoate metabolism,False,,0,1,1,0,True,expression_only
+pduC,,,,,up,Propanoate metabolism,False,,0,1,1,0,True,expression_only
+pduD,,,,,up,Propanoate metabolism,False,,0,1,1,0,True,expression_only
+potE,,,,up,up,Polyamines metabolism,False,,1,1,1,0,True,expression_only
+putA,,,,down,,Amino acid metabolism,True,,-1,0,-1,0,True,expression_only
+putP,,,,down,,Transporters,False,,-1,0,-1,0,True,expression_only
+rimI,STM4558,missense,0.0,,,RNA metabolism,False,ribosomal protein S18 modification,0,0,0,1,False,mutation_only
+speF,,,,up,up,Polyamines metabolism,False,,1,1,1,0,True,expression_only
+sthE,STM4591,stop_gained,,down,,Secretion system,False,fimbrial subunit; transcript down,-1,0,-1,1,True,coupled
+xseB,,,,up,,Nucleic acids metabolism,False,,1,0,1,0,True,expression_only
+yfeA,STM2410,missense,0.07,,,Cell membrane/cell wall,False,diguanylate cyclase/phosphodiesterase,0,0,0,1,False,mutation_only
+ygbD,STM2841,missense,0.0,,,Oxidative phosphorylation,False,putative oxidoreductase (norW),0,0,0,1,False,mutation_only
+yqhD,,,,,up,Propanoate metabolism,False,,0,1,1,0,True,expression_only
+zraP,,,,down,,Stress response,False,,-1,0,-1,0,True,expression_only

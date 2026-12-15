@@ -1,12 +1,12 @@
-gene,P_detect
-dcm,1.0
-yfeA,1.0
-ygbD,1.0
-cysG,1.0
-STM4440,1.0
-rimI,1.0
-menD,1.0
-sthE,1.0
-oadB,1.0
-ccmF,1.0
-ompF,0.0
+detector,mode,gene,score,score_basis,theoretical_eligible,resolved_by_FWHM_rule,denominator,gene_order,rank
+Bruker_Microflex_reflectron_R12000,pmf,dcm,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,1,1
+Bruker_Microflex_reflectron_R12000,pmf,menD,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,2,2
+Bruker_Microflex_reflectron_R12000,pmf,yfeA,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,3,3
+Bruker_Microflex_reflectron_R12000,pmf,ygbD,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,4,4
+Bruker_Microflex_reflectron_R12000,pmf,cysG,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,5,5
+Bruker_Microflex_reflectron_R12000,pmf,STM4440,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,6,6
+Bruker_Microflex_reflectron_R12000,pmf,rimI,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,7,7
+Bruker_Microflex_reflectron_R12000,pmf,sthE,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,8,8
+Bruker_Microflex_reflectron_R12000,pmf,ccmF,1.0,theoretical upper-bound eligibility; not a calibrated probability,True,,11,10,9
+Bruker_Microflex_reflectron_R12000,pmf,ompF,0.0,theoretical upper-bound eligibility; not a calibrated probability,False,,11,0,10
+Bruker_Microflex_reflectron_R12000,pmf,oadB,0.0,theoretical upper-bound eligibility; not a calibrated probability,False,,11,9,11

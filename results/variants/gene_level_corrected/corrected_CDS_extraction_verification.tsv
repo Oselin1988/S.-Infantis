@@ -1,0 +1,5 @@
+gene	isolate	accession	start	end	strand	CDS_nt	translated_aa	FAA_aa	translation_matches_FAA
+ccmF	NCP	CP167167.1	27767	29698	+	1932	643	643	True
+ccmF	ACV	CP167169.1	27768	29624	+	1857	618	618	True
+oadB	NCP	CP167167.1	3014477	3015778	-	1302	433	433	True
+oadB	ACV	CP167169.1	3014632	3015933	-	1302	433	433	True

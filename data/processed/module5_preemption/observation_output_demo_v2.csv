@@ -1,12 +1,12 @@
-gene,true_p,detections,posterior_mean
-yfeA,0.95,10,0.9166666666666666
-ygbD,0.95,9,0.8333333333333334
-cysG,0.92,9,0.8333333333333334
-rimI,0.9,10,0.9166666666666666
-dcm,0.8,9,0.8333333333333334
-STM4440,0.75,7,0.6666666666666666
-menD,0.55,6,0.5833333333333334
-sthE,0.5,3,0.3333333333333333
-ccmF,0.6,8,0.75
-oadB,0.1,1,0.16666666666666666
-ompF,0.0,0,0.08333333333333333
+gene,scenario_probability,detections,observations,posterior_alpha,posterior_beta,posterior_mean,evidence_type
+yfeA,0.95,10,10,11.0,1.0,0.9166666666666666,simulated Bernoulli observations; scenario demonstration only
+ygbD,0.95,10,10,11.0,1.0,0.9166666666666666,simulated Bernoulli observations; scenario demonstration only
+cysG,0.92,9,10,10.0,2.0,0.8333333333333334,simulated Bernoulli observations; scenario demonstration only
+rimI,0.9,10,10,11.0,1.0,0.9166666666666666,simulated Bernoulli observations; scenario demonstration only
+dcm,0.8,7,10,8.0,4.0,0.6666666666666666,simulated Bernoulli observations; scenario demonstration only
+STM4440,0.75,7,10,8.0,4.0,0.6666666666666666,simulated Bernoulli observations; scenario demonstration only
+menD,0.55,5,10,6.0,6.0,0.5,simulated Bernoulli observations; scenario demonstration only
+sthE,0.5,4,10,5.0,7.0,0.4166666666666667,simulated Bernoulli observations; scenario demonstration only
+ccmF,0.6,7,10,8.0,4.0,0.6666666666666666,simulated Bernoulli observations; scenario demonstration only
+oadB,0.0,0,10,1.0,11.0,0.08333333333333333,simulated Bernoulli observations; scenario demonstration only
+ompF,0.0,0,10,1.0,11.0,0.08333333333333333,simulated Bernoulli observations; scenario demonstration only

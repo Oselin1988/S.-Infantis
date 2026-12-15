@@ -4,7 +4,9 @@ Source: Drauch et al. (2025) Food Microbiol 129:104744."""
 import csv
 from pathlib import Path
 
-OUT = Path("/mnt/data/salmonella_twin/data/processed/module1_omics")
+ROOT = Path(__file__).resolve().parents[2]
+
+OUT = ROOT / "data/processed/module1_omics"
 OUT.mkdir(parents=True, exist_ok=True)
 
 mutated = {

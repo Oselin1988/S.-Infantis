@@ -1,12 +1,12 @@
-gene,P_detect
-rimI,0.7221151784153628
-STM4440,0.11913134676412834
-dcm,0.0
-yfeA,0.0
-ygbD,0.0
-cysG,0.0
-ompF,0.0
-menD,0.0
-sthE,0.0
-oadB,0.0
-ccmF,0.0
+detector,mode,gene,score,score_basis,theoretical_eligible,resolved_by_FWHM_rule,denominator,gene_order,rank
+Bruker_Microflex_linear_R1500,intact,rimI,0.721070218458205,Gaussian_model_score; assumed_ppm_SD,True,True,11,7,1
+Bruker_Microflex_linear_R1500,intact,STM4440,0.12019377670419024,Gaussian_model_score; assumed_ppm_SD,True,False,11,6,2
+Bruker_Microflex_linear_R1500,intact,ompF,0.0,outside_2-20_kDa_intact_window,False,False,11,0,3
+Bruker_Microflex_linear_R1500,intact,dcm,0.0,outside_2-20_kDa_intact_window,False,False,11,1,4
+Bruker_Microflex_linear_R1500,intact,menD,0.0,outside_2-20_kDa_intact_window,False,False,11,2,5
+Bruker_Microflex_linear_R1500,intact,yfeA,0.0,outside_2-20_kDa_intact_window,False,False,11,3,6
+Bruker_Microflex_linear_R1500,intact,ygbD,0.0,outside_2-20_kDa_intact_window,False,False,11,4,7
+Bruker_Microflex_linear_R1500,intact,cysG,0.0,outside_2-20_kDa_intact_window,False,False,11,5,8
+Bruker_Microflex_linear_R1500,intact,sthE,0.0,outside_2-20_kDa_intact_window,False,False,11,8,9
+Bruker_Microflex_linear_R1500,intact,oadB,0.0,outside_2-20_kDa_intact_window,False,False,11,9,10
+Bruker_Microflex_linear_R1500,intact,ccmF,0.0,outside_2-20_kDa_intact_window,False,False,11,10,11

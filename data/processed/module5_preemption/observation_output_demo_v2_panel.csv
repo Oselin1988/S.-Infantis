@@ -1,0 +1,7 @@
+stage,rank,gene,score,panel_size,panel_cumulative_score
+prior,1,yfeA,0.5,3,1.5
+prior,2,ygbD,0.5,3,1.5
+prior,3,cysG,0.5,3,1.5
+posterior_after_10_simulated_waves,1,yfeA,0.9166666666666666,3,2.75
+posterior_after_10_simulated_waves,2,ygbD,0.9166666666666666,3,2.75
+posterior_after_10_simulated_waves,3,rimI,0.9166666666666666,3,2.75

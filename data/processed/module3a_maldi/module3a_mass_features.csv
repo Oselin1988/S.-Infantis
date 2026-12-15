@@ -1,52 +1,52 @@
-gene,lt2_id,protein_id,wt_MH_Da,mut_MH_Da,delta_mass_Da,feature_class,note
-ompF,STM0999,NP_459974.1,40024.129,,0.0,abundance_only,AA change not reported in Table 1b; SIFT 0.00
-dcm,STM1992,NP_460943.1,54103.618,54202.698,99.08,peak_shift,G253R (Gly->Arg 253)
-menD,STM2309,NP_461251.1,61486.047,,,wt_peak_loss,premature stop; mutant mass < WT but truncation position unknown
-yfeA,STM2410,NP_461351.1,83143.018,83203.054,60.036,peak_shift,S482F (Ser->Phe 482)
-ygbD,STM2841,NP_461762.1,41147.49,41205.496,58.006,peak_shift,G301D (Gly->Asp 301)
-cysG,STM3477,NP_462380.1,50116.177,50072.188,-43.989,peak_shift,D303A (Asp->Ala 303; top hub)
-STM4440,STM4440,NP_463301.1,12312.246,12311.298,-0.948,peak_shift,E22K (Glu->Lys 22)
-rimI,STM4558,NP_463414.1,16677.504,16693.536,16.032,peak_shift,P131L (Pro->Leu 131)
-sthE,STM4591,NP_463447.1,37452.285,,,wt_peak_loss,premature stop; mutant mass < WT but truncation position unknown
-oadB,STM3351,NP_462261.1,44894.665,,,wt_peak_loss,"1-bp del, frameshift; mutant mass < WT but truncation position unknown"
-ccmF,STM2249,NP_461192.1,70338.247,,,wt_peak_loss,"1-bp del, frameshift; mutant mass < WT but truncation position unknown"
-adhE,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-arcB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-asrA,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-asrB,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-asrC,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-cadB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-cbiA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-cbiC,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-cbiD,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-ccmA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-ccmB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-ccmC,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-cysP,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-eutB,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-eutC,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-eutL,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-fis,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-fliB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-fliC,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-fumB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-glxR,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-hcr,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-holB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-hycA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-hycB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-mutM,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-napA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-narG,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-ndh,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-nirB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-pduA,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-pduC,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-pduD,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-potE,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-putA,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-putP,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-speF,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-xseB,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-yqhD,,,,,,state_up,mass not computed (no LT2 locus tag in Module 2); intensity direction only
-zraP,,,,,,state_down,mass not computed (no LT2 locus tag in Module 2); intensity direction only
+gene,ncp_prodigal_id,acv_prodigal_id,ncp_MH_Da,acv_MH_Da,delta_mass_Da,feature_class,note
+ompF,CP167167.1_2621,CP167169.1_2623,40082.134,40081.15,-0.984,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+dcm,CP167167.1_1695,CP167169.1_1696,54129.688,54228.767,99.079,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+menD,CP167167.1_1406,CP167169.1_1406,61473.993,36277.92,-25196.073,intact_peak_loss,actual NCP/ACV Prodigal-predicted protein sequences
+yfeA,CP167167.1_1304,CP167169.1_1303,83049.063,83109.099,60.036,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+ygbD,CP167167.1_1005,CP167169.1_1005,41067.441,41125.447,58.006,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+cysG,CP167167.1_358,CP167169.1_358,50128.166,50084.176,-43.99,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+STM4440,CP167167.1_3707,CP167169.1_3711,11900.975,11900.027,-0.948,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+rimI,CP167167.1_3596,CP167169.1_3600,16704.552,16720.583,16.031,peak_shift,actual NCP/ACV Prodigal-predicted protein sequences
+sthE,CP167167.1_3566,CP167169.1_3570,37436.29,30497.795,-6938.495,intact_peak_loss,actual NCP/ACV Prodigal-predicted protein sequences
+oadB,CP167167.1_2813,CP167169.1_2815,44812.648,44812.648,0.0,no_protein_sequence_difference,source-reported deletion not independently recovered in predicted protein sequence
+ccmF,CP167167.1_24,CP167169.1_24,70366.29,67608.694,-2757.596,intact_peak_loss,actual NCP/ACV Prodigal-predicted protein sequences
+adhE,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+arcB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+asrA,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+asrB,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+asrC,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+cadB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+cbiA,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+cbiC,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+cbiD,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+ccmA,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+ccmB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+ccmC,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+cysP,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+eutB,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+eutC,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+eutL,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+fis,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+fliB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+fliC,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+fumB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+glxR,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+hcr,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+holB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+hycA,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+hycB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+mutM,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+napA,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+narG,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+ndh,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+nirB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+pduA,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+pduC,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+pduD,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+potE,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+putA,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+putP,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled
+speF,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+xseB,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+yqhD,,,,,,state_up,expression-associated state direction only; mutation-derived mass not modelled
+zraP,,,,,,state_down,expression-associated state direction only; mutation-derived mass not modelled

@@ -2,7 +2,7 @@
 # Independent variant re-calling: ACV (CP167169) vs NCP reference (CP167167).
 # Corrected: DP filter dropped to >=1, --ploidy 1, base-quality filters loosened.
 set -euo pipefail
-ROOT=/mnt/data/salmonella_twin
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 REF="$ROOT/data/raw/ncbi_genomes/CP167167.fasta"
 QRY="$ROOT/data/raw/ncbi_genomes/CP167169.fasta"
 GFF="$ROOT/results/tables/CP167167_genes.gff"

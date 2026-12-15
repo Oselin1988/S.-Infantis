@@ -1,0 +1,12 @@
+gene,mutation_type,mutation_mechanism,ncp_length_aa,acv_length_aa,protein_sequences_identical,ncp_differential_mass_count_all,acv_differential_mass_count_all,ncp_differential_mass_count_700_4000,acv_differential_mass_count_700_4000,ncp_differential_masses_700_4000_Da,acv_differential_masses_700_4000_Da,pmf_eligible_700_4000,interpretation
+ompF,missense,peak_shift,363,363,False,6,6,0,0,,,False,theoretical eligibility only; not experimental detection
+dcm,missense,cleavage_change,476,476,False,6,9,2,8,2676.235;3718.693,1231.671;1562.661;2274.130;2629.351;2775.314;3004.418;3289.562;3817.772,True,theoretical eligibility only; not experimental detection
+menD,stop_gained,truncation_pattern,556,328,False,57,0,36,0,747.400;813.505;875.458;911.440;939.483;956.441;1031.559;1049.647;1067.541;1069.659;1103.580;1212.595;1240.601;1242.720;1368.696;1388.733;1389.715;1398.822;1496.755;1517.810;1545.817;1691.970;1728.849;1812.882;1848.071;2085.030;2241.131;2291.244;2392.302;2575.269;2612.435;2706.378;3196.746;3495.734;3605.898;3944.984,,True,theoretical eligibility only; not experimental detection
+yfeA,missense,peak_shift,729,729,False,6,6,5,5,1874.982;2031.083;2243.235;2399.336;2612.473,1935.018;2091.119;2303.272;2459.373;2672.509,True,theoretical eligibility only; not experimental detection
+ygbD,missense,peak_shift,377,377,False,6,6,3,3,996.584;1749.046;1976.209,1054.589;1807.051;2034.214,True,theoretical eligibility only; not experimental detection
+cysG,missense,peak_shift,457,457,False,6,6,3,3,965.484;1206.663;1560.901,921.494;1162.673;1516.911,True,theoretical eligibility only; not experimental detection
+STM4440,missense,cleavage_change,109,109,False,6,9,3,7,1968.076;2633.364;3348.696,1298.743;1352.692;1967.128;2068.024;2632.417;3347.812;3914.086,True,theoretical eligibility only; not experimental detection
+rimI,missense,peak_shift,148,148,False,3,3,2,2,2335.110;2491.211,2351.141;2507.242,True,theoretical eligibility only; not experimental detection
+sthE,stop_gained,truncation_pattern,361,297,False,13,3,4,1,2203.162;2359.263;2515.364;2646.405,1074.434,True,theoretical eligibility only; not experimental detection
+oadB,source_reported_deletion,unresolved,433,433,True,0,0,0,0,,,False,source-reported deletion not represented by a predicted protein sequence difference
+ccmF,frameshift,truncation_pattern,643,618,False,13,3,8,3,711.404;867.505;1023.606;2226.193;2545.357;2701.458;3292.789;3611.953,792.350;1858.946;3802.884,True,theoretical eligibility only; not experimental detection
